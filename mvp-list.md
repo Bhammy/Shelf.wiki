@@ -1,6 +1,7 @@
 # Minimum Viable Product Features
 
-## Auth/login - site has account creation, login, logout, and guest login features.
+## Auth/login
+  * Shelf has account creation, login, logout, and guest login features.
 
 ## ReadMe
 
