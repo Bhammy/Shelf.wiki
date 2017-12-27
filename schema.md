@@ -58,4 +58,4 @@
  | book_id | integer | not null |
  | user_id | integer | not null |
  | review_rating | float |   |
- | review_bodyd | text | not null |
+ | review_body | text | not null |
