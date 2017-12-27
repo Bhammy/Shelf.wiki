@@ -3,22 +3,28 @@
         1: { title: "Foundation",
           author: "Isaac Asimov",
           coverImageURL: "/assets/...img.png",
-          avgRating: 4.8
+          avgRating: 4.8,
+          reviews: [1, 2],
+          tags: ["science fiction", "space opera"]
         },
         2: { title: "Startide Rising",
           author: "David Brin",
           coverImageURL: "/assets/...img.png",
           avgRating: 4.7
+          tags: ["science fiction"]
         },
         3: { title: "The Art of War",
           author: "Sun Tzu",
           coverImageURL: "/assets/...img.png",
-          avgRating: 4.2
+          avgRating: 4.2,
+          reviews: [3],
+          tags: ["classics", "military strategy", "nonfiction"]
         },
         4: { title: "War and Peace",
           author: "Leo Tolstoy",
           coverImageURL: "/assets/...img.png",
-          avgRating: 4.9
+          avgRating: 4.9,
+          tags: ["classics", "fiction"]
         }
       },
 
