@@ -4,7 +4,16 @@
           author: "Isaac Asimov",
           coverImageURL: "/assets/...img.png",
           avgRating: 4.8,
-          reviews: [1, 2],
+          reviews: { 
+            1: { reviewAuthor: 2,
+              reviewRating: 5.0,
+              reviewBody: "A very good book."
+            },
+            2: { reviewAuthor: 2,
+              reviewRating: 3.0
+              reviewBody: "It was ok."
+            },
+          },
           tags: ["science fiction", "space opera"]
         },
         2: { title: "Startide Rising",
@@ -17,7 +26,12 @@
           author: "Sun Tzu",
           coverImageURL: "/assets/...img.png",
           avgRating: 4.2,
-          reviews: [3],
+          reviews: {
+            { 3: reviewAuthor: 1,
+              reviewRating: 4.5
+              reviewBody: "It was a classic."
+            },
+          },
           tags: ["classics", "military strategy", "nonfiction"]
         },
         4: { title: "War and Peace",
