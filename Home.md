@@ -2,7 +2,7 @@ Welcome to the Shelf wiki!
 
 Shelf is inspired by a popular book rating & review website.
 
-[Shelf Heroku]
+[Shelf Heroku Link]
 
 * [MVP list](mvp-list)
 * [Schema](schema)
