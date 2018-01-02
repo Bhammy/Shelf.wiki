@@ -28,27 +28,6 @@
  | shelf_id | integer | not null |
  | book_id | integer | not null |
 
-## Book Owners
- | Column Name | Column Type | Column Restriction |
- | ----------- | ----------- | ------------------ |
- | id | integer | not null, primary key |
- | book_id | integer | not null |
- | user_id | integer | not null |
-
-## Books Read
- | Column Name | Column Type | Column Restriction |
- | ----------- | ----------- | ------------------ |
- | id | integer | not null, primary key |
- | book_id | integer | not null |
- | user_id | integer | not null |
-
-## Books Users Want To Read
- | Column Name | Column Type | Column Restriction |
- | ----------- | ----------- | ------------------ |
- | id | integer | not null, primary key |
- | book_id | integer | not null |
- | user_id | integer | not null |
-
 ## Reviews
  | Column Name | Column Type | Column Restriction |
  | ----------- | ----------- | ------------------ |
