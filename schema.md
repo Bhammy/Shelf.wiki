@@ -13,8 +13,6 @@
  | id | integer | not null, primary key |
  | title | string | not null |
  | author | string | not null |
- | image_url | string |  |
- | avg_rating | float |  |
 
 ## Bookshelves
  | Column Name | Column Type | Column Restriction |
