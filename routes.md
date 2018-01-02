@@ -1,14 +1,10 @@
 # Frontend Routes
 ###
-* `/signup`
-* `/login`
+
 * `/`
-  * `/users/new`
   * `/users/:userId`
-  * `/shelves`
-    * `/shelves/:shelfId`
+  * `/shelves/:shelfId`
   * `/books`
-    * `/books/new`
     * `/books/:bookId`
     * `/books/:bookId/reviews`
 
@@ -16,7 +12,6 @@
 ###
 * `session`
   * `POST /session`
-  * `GET /session`
   * `DELETE /session`
 * `users`
   * `POST /users`
@@ -25,7 +20,6 @@
 * `books`
   * `GET /books`
   * `GET /books/:id`
-  * `POST /books`
   * `PATCH /books/:id`
 * `shelves`
   * `GET /shelves`
@@ -35,6 +29,5 @@
   * `DELETE /shelves/:id`
 * `reviews`
   * `POST /reviews`
-  * `GET /reviews/:id`
   * `PATCH /reviews/:id`
   * `DELETE /reviews/:id`
