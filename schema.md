@@ -13,6 +13,7 @@
  | id | integer | not null, primary key |
  | title | string | not null |
  | author | string | not null |
+ | description | string |   |
 
 ## Bookshelves
  | Column Name | Column Type | Column Restriction |
