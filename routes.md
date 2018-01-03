@@ -6,7 +6,6 @@
   * `/shelves/:shelfId`
   * `/books`
     * `/books/:bookId`
-    * `/books/:bookId/reviews`
 
 # API / Backend Routes
 ###
